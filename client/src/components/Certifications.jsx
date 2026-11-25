@@ -4,6 +4,11 @@ import './Certifications.css';
 
 const certificationsData = [
   {
+    name: "Python for Data Science",
+    issuer: "NPTEL",
+    image: "/cert-nptel.jpeg"
+  },
+  {
     name: "Full Stack Development (MERN) Internship",
     issuer: "ICT Academy of Kerala",
     image: "/cert-mern.jpg"

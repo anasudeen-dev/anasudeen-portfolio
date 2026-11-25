@@ -1,10 +1,9 @@
 import { useState, useEffect } from 'react';
 import './Hero.css';
 
-const roleText = "Software Engineer · MCA Student · MERN + AI Integrations";
+const roleText = "Software Engineer · MCA Student · MERN + Python + AI Integrations";
 
 function Hero() {
-  // This state holds however much of the text has "typed" so far
   const [typed, setTyped] = useState('');
 
   useEffect(() => {
@@ -13,11 +12,11 @@ function Hero() {
       setTyped(roleText.slice(0, index + 1));
       index++;
       if (index === roleText.length) {
-        clearInterval(interval); // stop once fully typed
+        clearInterval(interval);
       }
-    }, 35); // typing speed in milliseconds per character
+    }, 35);
 
-    return () => clearInterval(interval); // cleanup if component unmounts
+    return () => clearInterval(interval);
   }, []);
 
   return (
@@ -29,8 +28,7 @@ function Hero() {
         <span className="type-cursor"></span>
       </p>
       <p className="hero-desc">
-        I build web applications end-to-end — from database schema to deployed UI —
-        with a growing focus on integrating AI into practical, real-world tools.
+        I build web and mobile applications end-to-end — from database schema to deployed UI — with a growing focus on integrating AI into practical, real-world tools.
       </p>
       <div className="hero-btns">
         <a href="#projects" className="btn-primary">View Work →</a>

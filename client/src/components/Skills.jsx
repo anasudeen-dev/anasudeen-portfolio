@@ -2,9 +2,9 @@ import { useState, useEffect, useRef } from 'react';
 import './Skills.css';
 
 const skillsData = [
-  { category: "Languages", items: ["JavaScript", "Python", "Java", "C", "C++"] },
-  { category: "Frontend", items: ["React.js", "HTML", "CSS"] },
-  { category: "Backend", items: ["Node.js", "Express.js", "PHP"] },
+  { category: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java", "C", "C++"] },
+  { category: "Frontend & Mobile", items: ["React.js", "React Native", "Expo", "HTML", "CSS"] },
+  { category: "Backend", items: ["Node.js", "Express.js", "FastAPI", "PHP"] },
   { category: "Database & Tools", items: ["MongoDB", "MySQL", "SQL", "DBMS", "Git/GitHub", "REST APIs", "Vercel"] }
 ];
 

@@ -2,17 +2,17 @@ import { useState, useEffect, useRef } from 'react';
 import './Experience.css';
 
 const experienceData = [
+    {
+    role: "Full Stack Developer (Python) - Intern",
+    org: "Cybnix Infotech Solutions - Kochi, Keralam, India",
+    date: "Oct 2026 - Present",
+    description: "Working on Book My Funds (BMF), a fintech mobile app for mutual fund investing. Contributing across the stack: developing backend REST APIs in Python (FastAPI), building the React Native (TypeScript) frontend, integrating the app with the APIs, and testing and debugging end to end."
+  },
   {
     role: "Full Stack Development (MERN) Intern",
     org: "ICT Academy of Kerala",
     date: "Feb - Mar 2026",
     description: "Built full-stack web applications using MongoDB, Express.js, React.js, and Node.js. Developed frontend interfaces and backend REST APIs, and worked with database operations and Git/GitHub workflows."
-  },
-  {
-    role: "Smart India Hackathon - Internal Round",
-    org: "UC College Aluva",
-    date: "Sept 2025",
-    description: "Participated with an AI/ML problem statement focused on satellite navigation systems."
   }
 ];
 

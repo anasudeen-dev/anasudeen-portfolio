@@ -15,7 +15,7 @@ function Contact() {
         <a href="https://linkedin.com/in/anasudeen-s18" target="_blank" rel="noreferrer" className="contact-btn-ghost">
           LinkedIn
         </a>
-        <a href="https://github.com/anasdeen18" target="_blank" rel="noreferrer" className="contact-btn-ghost">
+        <a href="https://github.com/anasudeen-dev" target="_blank" rel="noreferrer" className="contact-btn-ghost">
           GitHub
         </a>
       </div>
